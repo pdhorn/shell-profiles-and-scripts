@@ -1,0 +1,1 @@
+A good zsh profile, useful scripts I like to put on all my laptops
